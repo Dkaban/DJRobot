@@ -6,7 +6,7 @@ A hands-on Raspberry Pi robot project combining motor control, gamepad input, li
 
 ## 🚀 Overview
 
-RJRobot is a DIY Raspberry Pi–powered robot designed for experimentation and learning.  
+DJRobot is a DIY Raspberry Pi–powered robot designed for experimentation and learning.  
 It’s built from real components, wired manually, and controlled using Python.
 
 The focus of this project is **understanding how software, electronics, and physical systems interact** — not hiding complexity behind frameworks.
