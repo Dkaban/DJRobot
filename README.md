@@ -1,13 +1,12 @@
-# 🛞 RoboCommand – RJ Robot
+# 🛞 RoboCommand – DJ Robot
 
 A hands-on Raspberry Pi robot project combining motor control, gamepad input, live camera feed, on-device UI, and audio output.  
-Built to learn robotics the *real* way — with wires, bugs, and physical constraints.
 
 ---
 
 ## 🚀 Overview
 
-RoboCommand is a DIY Raspberry Pi–powered robot designed for experimentation and learning.  
+RJRobot is a DIY Raspberry Pi–powered robot designed for experimentation and learning.  
 It’s built from real components, wired manually, and controlled using Python.
 
 The focus of this project is **understanding how software, electronics, and physical systems interact** — not hiding complexity behind frameworks.
